@@ -71,7 +71,7 @@ end
 
 gem "devise", "~> 5.0"
 gem "pundit", "~> 2.5"
-gem "view_component", "~> 4.12"
+gem "view_component", "~> 4.15"
 gem "pagy", "~> 43.6"
 gem "ransack", "~> 4.4"
 
